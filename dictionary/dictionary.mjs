@@ -477,7 +477,7 @@ const statusStates = {
 export function mountDictionary(root, {
   locale = navigator.language,
   lookup = lookupDictionary,
-  writeClipboard = value => copyPluginText("cloveric.dictionary", value),
+  writeClipboard = value => copyPluginText("swapxss.dictionary", value),
 } = {}) {
   let messages = labels[pluginLanguage(locale)];
   const part = (name) => root.querySelector('[data-dictionary-part="' + name + '"]');
@@ -940,6 +940,6 @@ if (typeof document !== "undefined") {
   const dictionary = document.querySelector("[data-dictionary]");
   if (dictionary) {
     const widget = mountDictionary(dictionary);
-    observePluginLanguage("cloveric.dictionary", widget.setLocale);
+    observePluginLanguage("swapxss.dictionary", widget.setLocale);
   }
 }

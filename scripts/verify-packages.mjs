@@ -14,7 +14,7 @@ for (const slug of ["calculator", "currency-converter", "dictionary", "weather",
   const manifest = JSON.parse(await readFile(join(folder, "manifest.json"), "utf8"));
   assert.match(manifest.version, /^\d+\.\d+\.\d+$/);
   assert.equal(manifest.entry, slug + "-" + manifest.version + ".html");
-  assert.deepEqual(manifest.source, { repository: "cloveric/tarobird-plugins", commit });
+  assert.deepEqual(manifest.source, { repository: "swapxss/tarobird-plugins", commit });
 
   const bytes = await readFile(join(folder, manifest.entry));
   assert.equal(bytes.length, manifest.artifact.sizeBytes);

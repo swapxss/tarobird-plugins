@@ -4,7 +4,7 @@ import { DICTIONARY_DOMAINS } from "./dictionary.mjs";
 await buildStandalone({
   directory: import.meta.url,
   slug: "dictionary",
-  id: "cloveric.dictionary",
+  id: "swapxss.dictionary",
   version: "1.7.0",
   templateFile: "dictionary-ui.html",
   marker: "<!-- dictionary-script -->",

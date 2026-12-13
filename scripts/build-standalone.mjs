@@ -39,7 +39,7 @@ export async function buildStandalone({
     description,
     descriptionZh,
     icon,
-    source: { repository: "cloveric/tarobird-plugins", commit },
+    source: { repository: "swapxss/tarobird-plugins", commit },
     artifact: { sha256: createHash("sha256").update(html).digest("hex"), sizeBytes: Buffer.byteLength(html) },
     entry,
     platforms: ["desktop"],

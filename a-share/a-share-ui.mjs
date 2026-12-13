@@ -549,7 +549,7 @@ async function selectIndex(slot, symbol) {
 
 async function restorePreferences() {
   try {
-    stockStorage = await openPluginStorage("cloveric.a-share");
+    stockStorage = await openPluginStorage("swapxss.a-share");
     const [stocks, benchmarks] = await Promise.allSettled([
       stockStorage.read(watchlistKey), stockStorage.read(indicesKey),
     ]);
@@ -574,7 +574,7 @@ for (const [slot, select] of indexSelectors.entries()) {
   }
   select.addEventListener("change", () => void selectIndex(slot, select.value));
 }
-observePluginLanguage("cloveric.a-share", language => {
+observePluginLanguage("swapxss.a-share", language => {
   stockLocale = language;
   stockLanguage.setLanguage(language);
   for (const select of indexSelectors) {

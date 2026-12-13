@@ -4,7 +4,7 @@ import { QUOTE_DOMAIN } from "./a-share-api.mjs";
 await buildStandalone({
   directory: import.meta.url,
   slug: "a-share",
-  id: "cloveric.a-share",
+  id: "swapxss.a-share",
   version: "2.2.0",
   templateFile: "a-share-ui.html",
   marker: "<!-- a-share-script -->",

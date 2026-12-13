@@ -817,7 +817,7 @@ test("all seven tools adopt the host language and keep their open inputs", async
   ];
   const ids = {
     calculator: "tarobird.calculator", "currency-converter": "tarobird.currency-converter",
-    dictionary: "cloveric.dictionary", weather: "cloveric.weather", "a-share": "cloveric.a-share",
+    dictionary: "swapxss.dictionary", weather: "swapxss.weather", "a-share": "swapxss.a-share",
     "image-compressor": "tarobird.image-compressor", "drawing-board": "tarobird.drawing-board",
   };
   await page.route("https://**/*", route => route.fulfill({ status: 503, headers: { "access-control-allow-origin": "*" } }));
@@ -1197,8 +1197,8 @@ test("weather saves and restores city shortcuts through the TaroBird storage bri
       if (request.id !== "standalone-plugin-locale") window.weatherStorageCalls.push([request.method, event.origin]);
       let result;
       if (request.method === "host.hello") {
-        result = { pluginId: "cloveric.weather", grantedCapabilities: ["network.domains", "storage.device"] };
-      } else if (request.key === "cloveric.weather.saved-places.v1") {
+        result = { pluginId: "swapxss.weather", grantedCapabilities: ["network.domains", "storage.device"] };
+      } else if (request.key === "swapxss.weather.saved-places.v1") {
         if (request.method === "storage.get") result = saved ?? null;
         if (request.method === "storage.set") {
           saved = request.value;
@@ -1582,7 +1582,7 @@ test("A-share saves watchlist and benchmarks in TaroBird device storage without 
       if (event.source !== frame?.contentWindow || request?.protocol !== "tarobird.plugin.v1") return;
       let result;
       if (request.method === "host.hello") {
-        result = { pluginId: "cloveric.a-share", locale: "zh", grantedCapabilities: ["storage.device", "network.domains"] };
+        result = { pluginId: "swapxss.a-share", locale: "zh", grantedCapabilities: ["storage.device", "network.domains"] };
       } else if (request.key === watchKey || request.key === indicesKey) {
         if (request.method === "storage.get") result = published.get(request.key) ?? null;
         if (request.method === "storage.set") {

@@ -623,7 +623,7 @@ window.addEventListener("pagehide", () => {
     showStatus(detailStatus, "", "");
   }
 });
-observePluginLanguage("cloveric.weather", language => {
+observePluginLanguage("swapxss.weather", language => {
   weatherLocale = language;
   weatherLanguage.setLanguage(language);
   dateFormat = new Intl.DateTimeFormat(language, { timeZone: "UTC", month: "numeric", day: "numeric", weekday: "short" });

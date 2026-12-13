@@ -4,7 +4,7 @@ import { WEATHER_DOMAINS } from "./weather-api.mjs";
 await buildStandalone({
   directory: import.meta.url,
   slug: "weather",
-  id: "cloveric.weather",
+  id: "swapxss.weather",
   version: "1.9.0",
   templateFile: "weather-ui.html",
   marker: "<!-- weather-script -->",

@@ -1,8 +1,8 @@
 # TaroBird plugins
 
-Optional extensions and standalone downloads for [TaroBird](https://github.com/cloveric/tarobird).
+Optional extensions and standalone downloads for [TaroBird](https://github.com/swapxss/tarobird).
 
-The TaroBird marketplace discovers the seven tools through a [signed catalog](https://github.com/cloveric/tarobird-plugins/releases/tag/official-catalog-v1). Infinite Canvas ships through TaroBird's separate Workbench extension release.
+The TaroBird marketplace discovers the seven tools through a [signed catalog](https://github.com/swapxss/tarobird-plugins/releases/tag/official-catalog-v1). Infinite Canvas ships through TaroBird's separate Workbench extension release.
 
 For standalone use, open the release, download the versioned `.html` file from **Assets**, and open it in a browser.
 
@@ -20,14 +20,14 @@ TaroBird verifies the catalog signature and checks the byte length and SHA-256 o
 
 | Extension | Release | Runs in |
 | --- | --- | --- |
-| Infinite Canvas | [`infinite-canvas-v1.0.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/infinite-canvas-v1.0.0) | Desktop App and desktop Chromium browsers |
-| Calculator | [`calculator-v1.4.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/calculator-v1.4.0) | Standalone HTML. Works offline in a browser. |
-| Currency Converter | [`currency-converter-v1.4.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/currency-converter-v1.4.0) | Standalone HTML. Supports online refresh and offline conversion. |
-| Dictionary | [`dictionary-v1.7.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/dictionary-v1.7.0) | Online lookup in a public English dictionary, Microsoft Azure Translator, DeepSeek, or Google Gemini. |
-| Weather | [`weather-v1.9.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/weather-v1.9.0) | Open-Meteo forecasts with city shortcuts and hourly charts. |
-| Stock Quotes | [`a-share-v2.2.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/a-share-v2.2.0) | Tencent quotes for five markets, with a watchlist and two benchmarks saved on this device. |
-| Image Compressor | [`image-compressor-v2.2.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/image-compressor-v2.2.0) | Standalone HTML. Resize by percentage, width and height, or longest edge. Export as JPEG, PNG, WebP, or BMP. |
-| Drawing Board | [`drawing-board-v2.3.0`](https://github.com/cloveric/tarobird-plugins/releases/tag/drawing-board-v2.3.0) | Standalone HTML. Textured brushes, layers, shapes, editable projects, and PNG export. |
+| Infinite Canvas | [`infinite-canvas-v1.0.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/infinite-canvas-v1.0.0) | Desktop App and desktop Chromium browsers |
+| Calculator | [`calculator-v1.4.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/calculator-v1.4.0) | Standalone HTML. Works offline in a browser. |
+| Currency Converter | [`currency-converter-v1.4.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/currency-converter-v1.4.0) | Standalone HTML. Supports online refresh and offline conversion. |
+| Dictionary | [`dictionary-v1.7.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/dictionary-v1.7.0) | Online lookup in a public English dictionary, Microsoft Azure Translator, DeepSeek, or Google Gemini. |
+| Weather | [`weather-v1.9.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/weather-v1.9.0) | Open-Meteo forecasts with city shortcuts and hourly charts. |
+| Stock Quotes | [`a-share-v2.2.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/a-share-v2.2.0) | Tencent quotes for five markets, with a watchlist and two benchmarks saved on this device. |
+| Image Compressor | [`image-compressor-v2.2.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/image-compressor-v2.2.0) | Standalone HTML. Resize by percentage, width and height, or longest edge. Export as JPEG, PNG, WebP, or BMP. |
+| Drawing Board | [`drawing-board-v2.3.0`](https://github.com/swapxss/tarobird-plugins/releases/tag/drawing-board-v2.3.0) | Standalone HTML. Textured brushes, layers, shapes, editable projects, and PNG export. |
 
 ## Trying the source version
 

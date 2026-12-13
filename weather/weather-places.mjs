@@ -1,7 +1,7 @@
 import { openPluginStorage } from "../scripts/plugin-host.mjs";
 import { hasWeatherCoordinates } from "./weather-api.mjs";
 
-export const WEATHER_PLACES_KEY = "cloveric.weather.saved-places.v1";
+export const WEATHER_PLACES_KEY = "swapxss.weather.saved-places.v1";
 export const MAX_WEATHER_PLACES = 32;
 
 export function weatherPlaceKey(place) {
@@ -32,7 +32,7 @@ export function parseWeatherPlaces(raw) {
 }
 
 export async function openWeatherPlaceStorage() {
-  const storage = await openPluginStorage("cloveric.weather");
+  const storage = await openPluginStorage("swapxss.weather");
   return {
     read: () => storage.read(WEATHER_PLACES_KEY),
     write: value => storage.write(WEATHER_PLACES_KEY, value),
